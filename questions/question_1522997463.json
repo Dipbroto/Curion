@@ -1,0 +1,30 @@
+{
+  "id": 1522997463,
+  "username": "Dip",
+  "question": "this is working!!!",
+  "timestamp": "2025-07-30T16:01:05.4077592",
+  "upvotes": 0,
+  "userVotes": {
+    "Siam": 1,
+    "Mrinmoy": -1,
+    "iamdip": 0
+  },
+  "replies": [
+    {
+      "author": "Siam",
+      "content": "yes",
+      "timestamp": "2025-07-30T16:01:19.1841422",
+      "upvotes": 1,
+      "userVotes": {
+        "Dip": 1
+      }
+    },
+    {
+      "author": "Dip",
+      "content": "thanks you for your reply!",
+      "timestamp": "2025-07-30T16:01:45.805458",
+      "upvotes": 0,
+      "userVotes": {}
+    }
+  ]
+}

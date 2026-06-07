@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.ChatWindow">
+    <top>
+        <Label fx:id="chatWithLabel" style="-fx-padding: 10; -fx-font-size: 18px;"/>
+    </top>
+    <center>
+        <ScrollPane fx:id="scrollPane" fitToWidth="true">
+            <content>
+                <VBox fx:id="messagesBox" spacing="8" style="-fx-padding: 10;"/>
+            </content>
+        </ScrollPane>
+    </center>
+    <bottom>
+        <HBox spacing="8" style="-fx-padding: 10;">
+            <TextField fx:id="inputField" HBox.hgrow="ALWAYS" promptText="Type a message..."/>
+            <Button text="Send" onAction="#sendMessage"/>
+        </HBox>
+    </bottom>
+</BorderPane>

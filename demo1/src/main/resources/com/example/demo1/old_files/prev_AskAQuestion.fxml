@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="546.0" prefWidth="924.0" style="-fx-background-color: edcc80;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.AskAQuestion">
+    <Label layoutX="333.0" layoutY="43.0" text="Ask a Question">
+        <font>
+            <Font name="System Bold" size="36.0" />
+        </font>
+    </Label>
+    <ScrollPane fitToHeight="true" fitToWidth="true" layoutX="180.0" layoutY="120.0" prefHeight="200.0" prefWidth="560.0">
+        <content>
+            <TextArea fx:id="questionField" promptText="Type your question here..." wrapText="true" />
+        </content>
+    </ScrollPane>
+    <Button fx:id="askButton" layoutX="390.0" layoutY="350.0" onAction="#postQuestion" prefHeight="45.0" prefWidth="150.0" style="-fx-background-color: #333; -fx-text-fill: white; -fx-font-size: 16px;" text="Ask Question" />
+    <Label fx:id="statusLabel" layoutX="320.0" layoutY="420.0" textFill="green">
+        <font>
+            <Font name="System Italic" size="16.0" />
+        </font>
+    </Label>
+   <Button layoutY="1.0" mnemonicParsing="false" onAction="#goHome" text="Home" />
+</AnchorPane>

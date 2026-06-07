@@ -1,0 +1,23 @@
+{
+  "id": -2071677019,
+  "username": "Mrinmoy",
+  "question": "I am Mrinmoy, are you gay ?",
+  "timestamp": "2025-08-07T18:32:42.8305416",
+  "upvotes": 3,
+  "userVotes": {
+    "iamDip": 1,
+    "Mrinmoy": 1,
+    "iamdip": 1
+  },
+  "replies": [
+    {
+      "author": "iamDip",
+      "content": "no, you are gay",
+      "timestamp": "2025-08-07T18:33:54.4965453",
+      "upvotes": 0,
+      "userVotes": {
+        "Mrinmoy": 0
+      }
+    }
+  ]
+}

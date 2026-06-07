@@ -1,0 +1,94 @@
+.question-box {
+    -fx-padding: 10;
+    -fx-border-color: #999;
+    -fx-background-color: #fffbe6;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-spacing: 8;
+}
+
+.question-text {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-wrap-text: true;
+}
+
+.vote-button {
+    -fx-background-color: #eee;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.vote-label {
+    -fx-text-fill: #555;
+    -fx-font-weight: bold;
+}
+
+.reply-toggle-button {
+    -fx-background-color: #e0e0e0;
+    -fx-cursor: hand;
+}
+
+.replies-box {
+    -fx-padding: 5 0 0 20;
+    -fx-spacing: 5;
+}
+
+.reply-row {
+    -fx-padding: 5;
+    -fx-background-color: #f0f0f0;
+    -fx-border-color: #ccc;
+    -fx-border-width: 1;
+    -fx-background-radius: 3;
+    -fx-border-radius: 3;
+}
+
+.reply-label {
+    -fx-font-size: 13px;
+}
+
+.reply-votes {
+    -fx-text-fill: #666;
+}
+
+.reply-input-row {
+    -fx-spacing: 5;
+    -fx-padding: 5 0 0 0;
+}
+
+.reply-field {
+    -fx-pref-width: 250;
+}
+
+.send-reply-button {
+    -fx-background-color: #cce5ff;
+    -fx-cursor: hand;
+}
+
+.question-actions {
+    -fx-spacing: 10;
+    -fx-padding: 5 0 0 0;
+}
+
+.filter-button {
+    -fx-background-color: #e0e0e0;
+    -fx-text-fill: #333;
+    -fx-font-size: 12px;
+    -fx-padding: 3 8 3 8;
+    -fx-cursor: hand;
+}
+
+.filter-button:hover {
+    -fx-background-color: #d0d0d0;
+}
+
+#usernameFilterField {
+    -fx-pref-width: 140px;
+    -fx-pref-height: 25px;
+    -fx-font-size: 12px;
+}
+
+.reply-content {
+    -fx-font-size: 14px;
+    -fx-padding: 3px 0;
+}

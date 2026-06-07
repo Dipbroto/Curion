@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity"
+            maxWidth="-Infinity"
+            minHeight="-Infinity"
+            minWidth="-Infinity"
+            prefHeight="539.0"
+            prefWidth="924.0"
+            xmlns="http://javafx.com/javafx/23.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.demo1.Login"
+            stylesheets="@login_styles.css">
+
+   <center>
+      <AnchorPane prefHeight="546.0" prefWidth="924.0" style="-fx-background-color: edcc80;" BorderPane.alignment="CENTER">
+         <children>
+            <ImageView fitHeight="413.0" fitWidth="394.0" layoutY="65.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="file:/D:/final%201-2%20project/demo1/src/image/Curion.png" />
+               </image>
+            </ImageView>
+            <Label layoutX="462.0" layoutY="208.0" text="Username">
+               <font>
+                  <Font name="System Bold" size="26.0" />
+               </font>
+            </Label>
+            <Label layoutX="462.0" layoutY="289.0" text="Password">
+               <font>
+                  <Font name="System Bold" size="26.0" />
+               </font>
+            </Label>
+            <TextField fx:id="username" layoutX="599.0" layoutY="214.0" promptText="Username" />
+            <PasswordField fx:id="password" layoutX="599.0" layoutY="295.0" promptText="Password" />
+            <Button fx:id="login" layoutX="564.0" layoutY="364.0" mnemonicParsing="false" onAction="#userLogin" prefHeight="37.0" prefWidth="70.0" text="Log In" />
+            <Label fx:id="wrongLogin" layoutX="460.0" layoutY="39.0" prefHeight="138.0" prefWidth="450.0" textFill="RED">
+               <font>
+                  <Font size="24.0" />
+               </font></Label>
+            <Label layoutX="90.0" layoutY="388.0" text="Don't have an account ?">
+               <font>
+                  <Font name="System Bold" size="19.0" />
+               </font>
+            </Label>
+            <Button fx:id="signup" layoutX="168.0" layoutY="430.0" mnemonicParsing="false" onAction="#userSignup" text="Sign Up" />
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>
+
+
+<!--Login page-->
+<!--This is the previous hello-view.fxml-->
+<!--the new one is named "login.fxml"-->
+<!--which uses a stylesheet called "login_styles.css"-->

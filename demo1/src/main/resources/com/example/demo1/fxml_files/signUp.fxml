@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.demo1.Signup"
+            fx:id="borderPane" prefWidth="924.0" prefHeight="546.0"
+            stylesheets="@../style_files/signUp_styles.css">
+
+    <center>
+        <VBox alignment="CENTER" spacing="20" prefWidth="924.0" prefHeight="546.0" styleClass="container">
+            <Label fx:id="wrongLogin" text="" styleClass="error-label"/>
+
+            <VBox spacing="10" styleClass="form-box">
+                <Label text="Username" styleClass="input-label"/>
+                <TextField fx:id="username" promptText="Enter username" styleClass="input-field"/>
+
+                <Label text="Email" styleClass="input-label"/>
+                <TextField fx:id="username1" promptText="Enter email" styleClass="input-field"/>
+
+                <Label text="Password" styleClass="input-label"/>
+                <PasswordField fx:id="password" promptText="Enter password" styleClass="input-field"/>
+            </VBox>
+
+            <HBox spacing="20" alignment="CENTER">
+                <Button fx:id="signup" text="Sign Up" onAction="#afterSignup" styleClass="primary-button"/>
+                <Button fx:id="back_btn" text="Back" onAction="#loginPage" styleClass="secondary-button"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,52 @@
+[
+  {
+    "username": "Dip",
+    "password": "dip123",
+    "email": "dip123@gmail.com",
+    "registrationDate": "2025-07-30T13:26:46.7086108",
+    "friends": [],
+    "friendRequests": [
+      "Siam"
+    ],
+    "sentFriendRequests": []
+  },
+  {
+    "username": "Siam",
+    "password": "siam",
+    "email": "siam123@gmail.com",
+    "registrationDate": "2025-07-30T16:00:44.3740672",
+    "friends": [],
+    "friendRequests": [],
+    "sentFriendRequests": []
+  },
+  {
+    "username": "Mrinmoy",
+    "password": "1234",
+    "email": "mrinmoy@gmail.com",
+    "registrationDate": "2025-08-07T18:32:05.7275167",
+    "friends": [],
+    "friendRequests": [
+      "iamDip",
+      "iamdip"
+    ],
+    "sentFriendRequests": []
+  },
+  {
+    "username": "iamDip",
+    "password": "1234",
+    "email": "imadip@gmail.com",
+    "registrationDate": "2025-08-07T18:33:19.2575297",
+    "friends": [],
+    "friendRequests": [],
+    "sentFriendRequests": []
+  },
+  {
+    "username": "iamdip",
+    "password": "iamdip",
+    "email": "iamdip@dip.com",
+    "registrationDate": "2026-06-02T19:05:05.6460859",
+    "friends": [],
+    "friendRequests": [],
+    "sentFriendRequests": []
+  }
+]

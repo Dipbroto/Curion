@@ -1,0 +1,167 @@
+.root-pane {
+    -fx-background-color: #f5f7fa;
+    -fx-padding: 0;
+    -fx-font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.top-container {
+    -fx-background-color: #ffffff;
+    -fx-padding: 20 30 15 30;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 0, 2, 0, 2);
+}
+
+.user-info-container {
+    -fx-spacing: 30;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.welcome-text {
+    -fx-fill: #2b2d42;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.email-text {
+    -fx-fill: #6c757d;
+    -fx-font-size: 16px;
+}
+
+.stats-container {
+    -fx-spacing: 15;
+}
+
+.stats-box {
+    -fx-padding: 10 15;
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #e9ecef;
+    -fx-border-width: 1;
+}
+
+.stat-number {
+    -fx-fill: #4361ee;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.stat-label {
+    -fx-fill: #6c757d;
+    -fx-font-size: 14px;
+}
+
+.tab-container {
+    -fx-alignment: CENTER_LEFT;
+}
+
+.tab-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #495057;
+    -fx-font-weight: bold;
+    -fx-padding: 8 25;
+    -fx-cursor: hand;
+    -fx-border-width: 0 0 3 0;
+    -fx-border-color: transparent;
+}
+
+.tab-button:hover {
+    -fx-text-fill: #4361ee;
+}
+
+.left-tab {
+    -fx-border-radius: 0;
+}
+
+.right-tab {
+    -fx-border-radius: 0;
+}
+
+.tab-button:selected {
+    -fx-border-color: #4361ee;
+    -fx-text-fill: #4361ee;
+}
+
+.friends-container {
+    -fx-padding: 10 0 0 0;
+}
+
+.friend-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #4361ee;
+    -fx-font-weight: bold;
+    -fx-padding: 5 15;
+    -fx-cursor: hand;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: transparent;
+}
+
+.friend-button:hover {
+    -fx-border-color: #4361ee;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-padding: 20;
+}
+
+.question-container {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.btn-primary {
+    -fx-background-color: #4361ee;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 20;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #3a56d4;
+}
+
+.btn-secondary {
+    -fx-background-color: transparent;
+    -fx-text-fill: #4361ee;
+    -fx-font-weight: bold;
+    -fx-padding: 8 20;
+    -fx-border-color: #4361ee;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 6;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #f0f5ff;
+}
+
+.question-text {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-wrap-text: true;
+}
+
+.question-box {
+    -fx-padding: 10;
+    -fx-border-color: #999;
+    -fx-background-color: #fffbe6;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-spacing: 8;
+}
+
+.replies-box {
+    -fx-padding: 5 0 0 20;
+    -fx-spacing: 5;
+}
+
+.reply-row {
+    -fx-padding: 5;
+    -fx-background-color: #f0f0f0;
+    -fx-border-color: #ccc;
+    -fx-border-width: 1;
+    -fx-background-radius: 3;
+    -fx-border-radius: 3;
+}

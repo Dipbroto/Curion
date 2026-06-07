@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.paint.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="924.0" stylesheets="@../style_files/AskAQuestion_styles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.AskAQuestion">
+    <children>
+        <Pane styleClass="background-pane" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0"/>
+        <VBox alignment="TOP_CENTER" layoutX="0.0" spacing="20" AnchorPane.bottomAnchor="40" AnchorPane.leftAnchor="40" AnchorPane.rightAnchor="40" AnchorPane.topAnchor="40">
+            <Label styleClass="title-label" text="Ask a Question">
+                <font>
+                    <Font name="System Bold" size="36.0" />
+                </font>
+                <effect>
+                    <DropShadow color="#00000080" radius="3" spread="0.3" />
+                </effect>
+            </Label>
+            <VBox spacing="10" styleClass="input-container">
+                <Label styleClass="field-label" text="Your Question:"/>
+                <TextArea fx:id="questionField" styleClass="question-text-area" promptText="Type your question here..."/>
+            </VBox>
+            <VBox spacing="10" styleClass="input-container">
+                <Label styleClass="field-label" text="Find User:"/>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <TextField fx:id="usernameSearchField" styleClass="search-field" promptText="Enter username..."/>
+                    <Button styleClass="search-button" text="Find" onAction="#findUser"/>
+                </HBox>
+                <Label fx:id="searchStatusLabel" styleClass="status-message"/>
+                <Label fx:id="friendStatusLabel" styleClass="error-message"/>
+            </VBox>
+            <HBox spacing="20" alignment="CENTER">
+                <Button styleClass="secondary-button" text="Home" onAction="#goHome"/>
+                <Button fx:id="askButton" styleClass="primary-button" text="Ask Question" onAction="#postQuestion"/>
+            </HBox>
+            <Label fx:id="statusLabel" styleClass="success-message"/>
+        </VBox>
+    </children>
+</AnchorPane>
